@@ -1,4 +1,5 @@
 using API.Features.Games.Models;
+using API.Features.Users.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace API.Context
@@ -8,66 +9,49 @@ namespace API.Context
         public MainContext(DbContextOptions<MainContext> options) : base(options) { }
 
         public DbSet<Game> Games { get; set; }
+        public DbSet<UserModel> Users { get; set; }
+        public DbSet<UserGame> UserGames { get; set; }
 
-        // The OnModelCreating method must be inside the DbContext class
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
 
-            // Configure Game entity using Fluent API
+            modelBuilder.Entity<UserModel>(entity =>
+            {
+                entity.HasKey(u => u.Id);
+                entity.Property(u => u.Username).IsRequired().HasMaxLength(100);
+                entity.Property(u => u.Email).IsRequired().HasMaxLength(200);
+                entity.Property(u => u.Bio).HasMaxLength(1000);
+                entity.Property(u => u.PasswordHash).IsRequired(); // 🔑 required
+                entity.Property(u => u.Role).HasMaxLength(50).HasDefaultValue("User"); // 🔑 role
+            });
+
+            modelBuilder.Entity<UserGame>(entity =>
+            {
+                entity.HasKey(ug => ug.Id);
+                entity.HasOne(ug => ug.User)
+                      .WithMany(u => u.UserGames)
+                      .HasForeignKey(ug => ug.UserId);
+                entity.HasOne(ug => ug.Game)
+                      .WithMany()
+                      .HasForeignKey(ug => ug.GameId);
+            });
+
             modelBuilder.Entity<Game>(entity =>
             {
-                // Sets the primary key for the table.
                 entity.HasKey(g => g.GameId);
-
-                // Configures the Name property. It's required and has a max length of 100.
-                entity.Property(g => g.Name)
-                    .IsRequired()
-                    .HasMaxLength(100);
-
-                // Configures the ShortDescription property. It's optional with a max length of 500.
-                entity.Property(g => g.ShortDescription)
-                    .HasMaxLength(500);
-
-                // Sets the specific database column type for DetailedDescription to NTEXT.
-                entity.Property(g => g.DetailedDescription)
-                    .HasColumnType("NTEXT");
-
-                // Sets the specific database column type for Price.
-                entity.Property(g => g.Price)
-                    .HasColumnType("decimal(18, 2)");
-
-                // Configures the Developer property. It's optional with a max length of 200.
-                entity.Property(g => g.Developer)
-                    .HasMaxLength(200);
-
-                // Configures the Publisher property. It's optional with a max length of 200.
-                entity.Property(g => g.Publisher)
-                    .HasMaxLength(200);
-
-                // Configures the Categories property. It's optional with a max length of 500.
-                entity.Property(g => g.Categories)
-                    .HasMaxLength(500);
-
-                // Configures the Tags property. It's optional with a max length of 500.
-                entity.Property(g => g.Tags)
-                    .HasMaxLength(500);
-
-                // Configures the HeaderImageUrl property. It's optional with a max length of 500.
-                entity.Property(g => g.HeaderImageUrl)
-                    .HasMaxLength(500);
-
-                // Configures the BackgroundImageUrl property. It's optional with a max length of 500.
-                entity.Property(g => g.BackgroundImage)
-                    .HasMaxLength(500);
-                    
-                // Configures IsFeatured with its default value from the model.
-                entity.Property(g => g.IsFeatured)
-                    .HasDefaultValue(false);
-
-                // Configures IsPublished with its default value from the model.
-                entity.Property(g => g.IsPublished)
-                    .HasDefaultValue(true);
+                entity.Property(g => g.Name).IsRequired().HasMaxLength(100);
+                entity.Property(g => g.ShortDescription).HasMaxLength(500);
+                entity.Property(g => g.DetailedDescription).HasColumnType("NTEXT");
+                entity.Property(g => g.Price).HasColumnType("decimal(18, 2)");
+                entity.Property(g => g.Developer).HasMaxLength(200);
+                entity.Property(g => g.Publisher).HasMaxLength(200);
+                entity.Property(g => g.Categories).HasMaxLength(500);
+                entity.Property(g => g.Tags).HasMaxLength(500);
+                entity.Property(g => g.HeaderImageUrl).HasMaxLength(500);
+                entity.Property(g => g.BackgroundImage).HasMaxLength(500);
+                entity.Property(g => g.IsFeatured).HasDefaultValue(false);
+                entity.Property(g => g.IsPublished).HasDefaultValue(true);
             });
         }
     }
