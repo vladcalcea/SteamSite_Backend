@@ -70,7 +70,28 @@ builder.Services.AddCors(options =>
     });
 });
 
+// Ensure DB is migrated + seed admin account
 var app = builder.Build();
+
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<MainContext>();
+    context.Database.Migrate();
+
+    if (!context.Users.Any(u => u.Role == "Admin"))
+    {
+        var hasher = new PasswordHasher<UserModel>();
+        var admin = new UserModel
+        {
+            Username = "admin",
+            Email = "admin@example.com",
+            Role = "Admin"
+        };
+        admin.PasswordHash = hasher.HashPassword(admin, "Admin123!");
+        context.Users.Add(admin);
+        context.SaveChanges();
+    }
+}
 
 // Middleware
 if (app.Environment.IsDevelopment())

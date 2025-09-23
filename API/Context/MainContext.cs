@@ -22,8 +22,8 @@ namespace API.Context
                 entity.Property(u => u.Username).IsRequired().HasMaxLength(100);
                 entity.Property(u => u.Email).IsRequired().HasMaxLength(200);
                 entity.Property(u => u.Bio).HasMaxLength(1000);
-                entity.Property(u => u.PasswordHash).IsRequired(); // 🔑 required
-                entity.Property(u => u.Role).HasMaxLength(50).HasDefaultValue("User"); // 🔑 role
+                entity.Property(u => u.PasswordHash).IsRequired().HasMaxLength(1000);  
+                entity.Property(u => u.Role).HasMaxLength(50).HasDefaultValue("User"); 
             });
 
             modelBuilder.Entity<UserGame>(entity =>

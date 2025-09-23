@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "0MXxkkWtkbF7im4lJgEP+1ZYACcyaiZ8K4Bl1cYLj8Y=",
+  "Hash": "Mn3ZndiENKFaA5Xpk5og90n+9pJvCUzXLNWMbXZf2Oc=",
   "Source": "API",
   "BasePath": "_content/API",
   "Mode": "Default",
@@ -129,6 +129,44 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\ed5bdfed-e25f-49c2-9b76-a501a04d90d5.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg",
+      "SourceId": "API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
+      "BasePath": "_content/API",
+      "RelativePath": "images/f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg",
+      "SourceId": "API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
+      "BasePath": "_content/API",
+      "RelativePath": "images/fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg"
     }
   ]
 }

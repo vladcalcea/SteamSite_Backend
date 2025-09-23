@@ -25,6 +25,14 @@
       "PackagePath": "staticwebassets\\images\\ed5bdfed-e25f-49c2-9b76-a501a04d90d5.jpg"
     },
     {
+      "Id": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg",
+      "PackagePath": "staticwebassets\\images\\f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg",
+      "PackagePath": "staticwebassets\\images\\fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg"
+    },
+    {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.API.Microsoft.AspNetCore.StaticWebAssets.props",
       "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
     },
