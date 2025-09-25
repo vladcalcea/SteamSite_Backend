@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "Mn3ZndiENKFaA5Xpk5og90n+9pJvCUzXLNWMbXZf2Oc=",
+  "Hash": "n5V+JY0YuWEhQ9bGWB8fuIiWuir8yBwEszIWry1HAyw=",
   "Source": "API",
   "BasePath": "_content/API",
   "Mode": "Default",
@@ -17,12 +17,12 @@
   ],
   "Assets": [
     {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\374fad29-f084-4291-8317-72d671545407.jpg",
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\14ba67cc-1830-403f-8d76-3bc942d74703.jpg",
       "SourceId": "API",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
       "BasePath": "_content/API",
-      "RelativePath": "images/374fad29-f084-4291-8317-72d671545407.jpg",
+      "RelativePath": "images/14ba67cc-1830-403f-8d76-3bc942d74703.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -33,15 +33,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\374fad29-f084-4291-8317-72d671545407.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\14ba67cc-1830-403f-8d76-3bc942d74703.jpg"
     },
     {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\5f3ba910-3991-4801-a5bc-97a9d29c464d.jpg",
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\24b7e286-d3fa-46dd-bc53-a10bf6e40732.jpg",
       "SourceId": "API",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
       "BasePath": "_content/API",
-      "RelativePath": "images/5f3ba910-3991-4801-a5bc-97a9d29c464d.jpg",
+      "RelativePath": "images/24b7e286-d3fa-46dd-bc53-a10bf6e40732.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -52,15 +52,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\5f3ba910-3991-4801-a5bc-97a9d29c464d.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\24b7e286-d3fa-46dd-bc53-a10bf6e40732.jpg"
     },
     {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\75774516-8a0b-4132-bc0a-c0534688d586.jpg",
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\6bd5a854-b5c9-4a3c-9c8c-d517e053bb1d.jpg",
       "SourceId": "API",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
       "BasePath": "_content/API",
-      "RelativePath": "images/75774516-8a0b-4132-bc0a-c0534688d586.jpg",
+      "RelativePath": "images/6bd5a854-b5c9-4a3c-9c8c-d517e053bb1d.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -71,15 +71,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\75774516-8a0b-4132-bc0a-c0534688d586.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\6bd5a854-b5c9-4a3c-9c8c-d517e053bb1d.jpg"
     },
     {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\991048ce-52f9-47f3-88e6-9136d0c01535.jpg",
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\a1cfe60e-f4c2-42e5-b3d8-49d8d12b9300.jpg",
       "SourceId": "API",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
       "BasePath": "_content/API",
-      "RelativePath": "images/991048ce-52f9-47f3-88e6-9136d0c01535.jpg",
+      "RelativePath": "images/a1cfe60e-f4c2-42e5-b3d8-49d8d12b9300.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -90,15 +90,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\991048ce-52f9-47f3-88e6-9136d0c01535.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\a1cfe60e-f4c2-42e5-b3d8-49d8d12b9300.jpg"
     },
     {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\a3d56a08-c4d3-4fef-87cc-1c74d919793a.jpg",
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\a8a96544-4ab7-4f9d-870a-799aaefe586a.jpg",
       "SourceId": "API",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
       "BasePath": "_content/API",
-      "RelativePath": "images/a3d56a08-c4d3-4fef-87cc-1c74d919793a.jpg",
+      "RelativePath": "images/a8a96544-4ab7-4f9d-870a-799aaefe586a.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -109,15 +109,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\a3d56a08-c4d3-4fef-87cc-1c74d919793a.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\a8a96544-4ab7-4f9d-870a-799aaefe586a.jpg"
     },
     {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\ed5bdfed-e25f-49c2-9b76-a501a04d90d5.jpg",
+      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\c5067e7f-cd9b-4729-a0e4-37da7a4531fa.jpg",
       "SourceId": "API",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
       "BasePath": "_content/API",
-      "RelativePath": "images/ed5bdfed-e25f-49c2-9b76-a501a04d90d5.jpg",
+      "RelativePath": "images/c5067e7f-cd9b-4729-a0e4-37da7a4531fa.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -128,45 +128,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\ed5bdfed-e25f-49c2-9b76-a501a04d90d5.jpg"
-    },
-    {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg",
-      "SourceId": "API",
-      "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
-      "BasePath": "_content/API",
-      "RelativePath": "images/f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\f29a8938-27cf-4824-885b-5a833fe4fb2e.jpg"
-    },
-    {
-      "Identity": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\images\\fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg",
-      "SourceId": "API",
-      "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\vladc\\RiderProjects\\Backend Api\\SteamSite\\api\\wwwroot\\",
-      "BasePath": "_content/API",
-      "RelativePath": "images/fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\fbe249f3-ceaf-43e1-9db5-f960589f9f47.jpg"
+      "OriginalItemSpec": "wwwroot\\images\\c5067e7f-cd9b-4729-a0e4-37da7a4531fa.jpg"
     }
   ]
 }

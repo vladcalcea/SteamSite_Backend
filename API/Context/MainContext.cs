@@ -1,5 +1,6 @@
 using API.Features.Games.Models;
 using API.Features.Users.Models;
+using API.Features.Friends.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace API.Context
@@ -11,9 +12,24 @@ namespace API.Context
         public DbSet<Game> Games { get; set; }
         public DbSet<UserModel> Users { get; set; }
         public DbSet<UserGame> UserGames { get; set; }
+        
+        public DbSet<Friendship> Friendships { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            base.OnModelCreating(modelBuilder);
+
+            modelBuilder.Entity<Friendship>()
+                .HasOne(f => f.User)
+                .WithMany()
+                .HasForeignKey(f => f.UserId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            modelBuilder.Entity<Friendship>()
+                .HasOne(f => f.Friend)
+                .WithMany()
+                .HasForeignKey(f => f.FriendId)
+                .OnDelete(DeleteBehavior.Restrict);
             base.OnModelCreating(modelBuilder);
 
             modelBuilder.Entity<UserModel>(entity =>
