@@ -336,7 +336,7 @@ app.MapPost("/api/games", [Authorize(Roles = "Admin")] async (HttpRequest reques
             backgroundImageFileName = fileName;
         }
         
-        // ✅ FIX START: Process multiple carousel images
+        //  FIX START: Process multiple carousel images
         var carouselImageUrls = new List<string>();
         var carouselFiles = request.Form.Files.GetFiles("gameImages"); // Use the key from the frontend
         
@@ -356,7 +356,7 @@ app.MapPost("/api/games", [Authorize(Roles = "Admin")] async (HttpRequest reques
         
         // Join the list of paths into a single comma-separated string for the database
         game.CarouselImageUrls = string.Join(",", carouselImageUrls);
-        // ✅ FIX END
+        //  FIX END
 
         game.HeaderImageUrl = headerImageFileName != null ? $"/images/{headerImageFileName}" : null;
         game.BackgroundImage = backgroundImageFileName != null ? $"/images/{backgroundImageFileName}" : null;
@@ -412,7 +412,7 @@ app.MapPut("/api/games/{id:int}", [Authorize(Roles = "Admin")] async (int id, Ht
             game.BackgroundImage = $"/images/{fileName}";
         }
 
-        // ✅ FIX START: Process multiple carousel images on update
+        //  FIX START: Process multiple carousel images on update
         var carouselFiles = request.Form.Files.GetFiles("gameImages");
         if (carouselFiles.Any()) // Only overwrite if new images are uploaded
         {
@@ -432,7 +432,7 @@ app.MapPut("/api/games/{id:int}", [Authorize(Roles = "Admin")] async (int id, Ht
             }
             game.CarouselImageUrls = string.Join(",", carouselImageUrls);
         }
-        // ✅ FIX END
+        //  FIX END
     }
 
     await context.SaveChangesAsync();
@@ -459,13 +459,11 @@ app.MapGet("/api/games/{id:int}", async (int id, MainContext context) =>
         return Results.NotFound();
     }
 
-    // Convert the comma-separated string into an array of URLs for the frontend.
     var carouselImages = game.CarouselImageUrls?
         .Split(new[] { ',' }, StringSplitOptions.RemoveEmptyEntries)
         .Select(url => url.Trim())
         .ToList() ?? new List<string>();
 
-    // Return an anonymous object (DTO-like structure) that includes the new fields
     var gameDetails = new
     {
         game.GameId,
@@ -482,9 +480,7 @@ app.MapGet("/api/games/{id:int}", async (int id, MainContext context) =>
         game.IsPublished,
         game.HeaderImageUrl,
         game.BackgroundImage,
-        // The frontend expects a field named 'trailerUrl'
-        game.TrailerUrl, 
-        // The frontend expects an array named 'gameImages'
+        game.TrailerUrl,
         gameImages = carouselImages 
     };
 
@@ -587,7 +583,7 @@ app.MapPost("/api/profile/add", [Authorize] async (HttpRequest request, ClaimsPr
 // 🔹 FRIENDS ENDPOINTS
 //
 
-// ✅ Send a friend request
+//  Send a friend request
 app.MapPost("/api/friends/add/{friendUsername}", [Authorize] async (string friendUsername, ClaimsPrincipal user, MainContext context) =>
 {
     var username = user.FindFirst(ClaimTypes.Name)?.Value;
@@ -622,7 +618,7 @@ app.MapPost("/api/friends/add/{friendUsername}", [Authorize] async (string frien
     return Results.Ok(new { message = "Friend request sent" });
 });
 
-// ✅ Accept friend request
+//  Accept friend request
 app.MapPost("/api/friends/accept/{requestId}", [Authorize] async (int requestId, ClaimsPrincipal user, MainContext context) =>
 {
     var username = user.FindFirst(ClaimTypes.Name)?.Value;
@@ -639,7 +635,7 @@ app.MapPost("/api/friends/accept/{requestId}", [Authorize] async (int requestId,
     return Results.Ok(new { message = "Friend request accepted" });
 });
 
-// ✅ Reject/Cancel friend request
+//  Reject/Cancel friend request
 app.MapPost("/api/friends/reject/{requestId}", [Authorize] async (int requestId, ClaimsPrincipal user, MainContext context) =>
 {
     var username = user.FindFirst(ClaimTypes.Name)?.Value;
@@ -666,7 +662,7 @@ app.MapPost("/api/friends/reject/{requestId}", [Authorize] async (int requestId,
     return Results.Ok(new { message = message });
 });
 
-// ✅ Remove a friend (unfriend)
+//  Remove a friend (unfriend)
 app.MapPost("/api/friends/remove/{friendUsername}", [Authorize] async (string friendUsername, ClaimsPrincipal user, MainContext context) =>
 {
     var username = user.FindFirst(ClaimTypes.Name)?.Value;
@@ -689,7 +685,7 @@ app.MapPost("/api/friends/remove/{friendUsername}", [Authorize] async (string fr
     return Results.Ok(new { message = "Friend removed" });
 });
 
-// ✅ Get my friends list
+//  Get my friends list
 app.MapGet("/api/friends", [Authorize] async (ClaimsPrincipal user, MainContext context) =>
 {
     var username = user.FindFirst(ClaimTypes.Name)?.Value;
@@ -710,7 +706,7 @@ app.MapGet("/api/friends", [Authorize] async (ClaimsPrincipal user, MainContext 
     return Results.Ok(friends);
 });
 
-// ✅ Get pending requests (incoming)
+//  Get pending requests (incoming)
 app.MapGet("/api/friends/pending", [Authorize] async (ClaimsPrincipal user, MainContext context) =>
 {
     var username = user.FindFirst(ClaimTypes.Name)?.Value;
@@ -730,7 +726,7 @@ app.MapGet("/api/friends/pending", [Authorize] async (ClaimsPrincipal user, Main
     return Results.Ok(pending);
 });
 
-// ✅ Get sent requests (outgoing)
+//  Get sent requests (outgoing)
 app.MapGet("/api/friends/sent", [Authorize] async (ClaimsPrincipal user, MainContext context) =>
 {
     var username = user.FindFirst(ClaimTypes.Name)?.Value;
@@ -750,7 +746,7 @@ app.MapGet("/api/friends/sent", [Authorize] async (ClaimsPrincipal user, MainCon
     return Results.Ok(sent);
 });
 
-// ✅ Check relationship status with another user
+//  Check relationship status with another user
 app.MapGet("/api/friends/status/{username}", [Authorize] async (string username, ClaimsPrincipal user, MainContext context) =>
 {
     var currentUsername = user.FindFirst(ClaimTypes.Name)?.Value;

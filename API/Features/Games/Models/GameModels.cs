@@ -80,14 +80,14 @@ namespace API.Features.Games.Models
         [StringLength(500)]
         public string? BackgroundImage { get; set; }
 
-        // 🆕 NEW FIELD 1: Video Trailer URL
+        // Video Trailer URL
         /// <summary>
         /// URL for the game's trailer (e.g., YouTube link)
         /// </summary>
         [StringLength(500)]
         public string? TrailerUrl { get; set; } // <--- ADD THIS
 
-        // 🆕 NEW FIELD 2: Screenshot/Carousel Image URLs (as a comma-separated string)
+        // Screenshot/Carousel Image URLs (as a comma-separated string)
         /// <summary>
         /// Comma-separated list of image URLs for the main carousel/screenshots.
         /// </summary>
